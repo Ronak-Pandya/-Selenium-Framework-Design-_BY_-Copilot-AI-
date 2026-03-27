@@ -1,0 +1,2 @@
+17:29:50.562 [ApplicationImpl pooled thread 22] INFO  c.b.s.l.BrowserStackRunExtension - maven
+17:29:50.564 [ApplicationImpl pooled thread 22] INFO  com.browserstack.sdk.utils.Helpers - null
